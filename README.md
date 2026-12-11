@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
+[![unsolved-science PR #4917](https://img.shields.io/badge/unsolved--science-PR%20%234917-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4917)
 
 A complete, standalone Lean 4 (`v4.36.0`, `Init`-only) negative resolution of **Problem 1.27** (A. T. Gainov) from *The Dniester Notebook: Unsolved Problems in the Theory of Rings and Modules* (4th edition, 1993):
 
